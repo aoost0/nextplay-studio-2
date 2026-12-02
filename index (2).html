@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NextPlay Studio creates custom sports and gaming graphics, player cards and esports branding.">
+<title>NextPlay Studio | Design the Next Level</title>
+<style>
+:root{--navy:#101c32;--blue:#168bdf;--cyan:#36b9ff;--ink:#172235;--muted:#64748b;--pale:#eef6fd;--line:#dce5ef;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7f9fc;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 5px 20px #08132630}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.7px}.brand img{width:54px;height:54px;object-fit:contain;background:white;border-radius:10px}.brand span{font-size:18px}.brand small{display:block;color:#8bd5ff;font-size:10px;letter-spacing:2px}
+nav{display:flex;align-items:center;gap:24px;font-size:14px;font-weight:700}nav a:hover{color:var(--cyan)}
+.cart-pill{background:var(--blue);padding:9px 14px;border-radius:99px}
+.hero{background:radial-gradient(circle at 80% 20%,#1d5b91 0,transparent 32%),linear-gradient(120deg,#101c32,#142b4a);color:white;padding:84px 0 78px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:38px}
+.eyebrow{color:#80d2ff;text-transform:uppercase;letter-spacing:2.5px;font-size:12px;font-weight:800}
+h1{font-size:clamp(42px,6vw,72px);line-height:.98;letter-spacing:-2.5px;margin:15px 0 20px}
+h1 em{font-style:normal;color:#45baff}.hero p{max-width:570px;color:#d6e3f2;font-size:18px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{border:0;display:inline-block;padding:13px 20px;border-radius:9px;font-weight:800;cursor:pointer;font-size:14px}.primary{background:var(--blue);color:white}.primary:hover{background:#0875c3}.secondary{border:1px solid #8da9c5;color:white}.hero-logo{background:white;border-radius:22px;padding:20px;box-shadow:0 22px 60px #0005;transform:rotate(2deg)}.hero-logo img{display:block;width:100%;height:auto}
+.trust{background:white;border-bottom:1px solid var(--line)}.trust-row{display:flex;justify-content:space-around;gap:18px;padding:18px 0;flex-wrap:wrap;color:#52647b;font-size:13px;font-weight:700}
+section{padding:70px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 35px}.section-head h2{font-size:34px;color:var(--navy);margin:8px 0}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 24px #142b4a0a}.visual{height:175px;padding:20px;display:flex;align-items:center;justify-content:center;color:white;font-weight:900;text-align:center;letter-spacing:1px;font-size:25px;background:linear-gradient(135deg,#10213d,#167bc0)}.visual.purple{background:linear-gradient(135deg,#211b48,#6b4ed3)}.visual.teal{background:linear-gradient(135deg,#123b43,#159eaa)}.visual span{border:2px solid #ffffff80;padding:17px 20px;border-radius:12px;max-width:90%}
+.card-body{padding:20px}.card h3{margin:0 0 7px;color:var(--navy)}.card p{margin:0 0 16px;color:var(--muted);font-size:14px;min-height:62px}.price-row{display:flex;align-items:center;justify-content:space-between;gap:10px}.price{font-size:20px;font-weight:900;color:var(--navy)}.add{background:var(--navy);color:white;border:0;border-radius:8px;padding:10px 13px;font-weight:800;cursor:pointer}.add:hover{background:var(--blue)}
+.about{background:#edf5fc}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about h2{font-size:34px;color:var(--navy);line-height:1.1}.about p{color:#53657a}.features{display:grid;grid-template-columns:1fr 1fr;gap:12px}.feature{background:white;border:1px solid var(--line);border-radius:12px;padding:17px;font-weight:800;color:var(--navy)}.feature small{display:block;color:var(--muted);font-weight:400;margin-top:4px}
+.order{background:white}.order-box{max-width:760px;margin:auto;background:var(--navy);color:white;border-radius:18px;padding:30px}.order-box h2{margin-top:0;font-size:30px}.order-box p{color:#d2deed}.order-list{background:#ffffff12;border:1px solid #ffffff2b;border-radius:10px;padding:15px;margin:18px 0;min-height:55px}.order-list ul{margin:0;padding-left:20px}.order-actions{display:flex;gap:10px;flex-wrap:wrap}.order-actions .secondary{background:transparent}.note{font-size:12px;color:#9eb3ca!important;margin-bottom:0}
+footer{background:#0b1424;color:#c8d5e5;padding:28px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#101c32;color:white;padding:12px 18px;border-radius:10px;box-shadow:0 8px 30px #0003;display:none;z-index:20}
+@media(max-width:760px){.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding:60px 0}.hero-logo{max-width:420px;margin:auto}.cards{grid-template-columns:1fr}.nav{height:auto;padding:12px 0;flex-wrap:wrap}.brand img{width:44px;height:44px}nav{width:100%;justify-content:space-between;gap:10px;font-size:12px}.section-head h2,.about h2{font-size:29px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home"><img src="assets/nextplay-logo.png" alt="NextPlay Studio logo"><span>NEXTPLAY<small>STUDIO</small></span></a>
+  <nav><a href="#shop">Shop</a><a href="#about">About</a><a href="#order">My order <span class="cart-pill" id="cartCount">0</span></a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div><div class="eyebrow">Sports • Gaming • Design</div><h1>DESIGN THE<br><em>NEXT LEVEL.</em></h1>
+  <p>Stand out on game day. NextPlay Studio creates bold, custom graphics for sports teams, players and gaming communities.</p>
+  <div class="actions"><a class="btn primary" href="#shop">Explore the shop</a><a class="btn secondary" href="#about">Meet the studio</a></div></div>
+  <div class="hero-logo"><img src="assets/nextplay-logo.png" alt="NextPlay Studio brand mark"></div>
+</div></section>
+<div class="trust"><div class="wrap trust-row"><span>⚡ Custom-made designs</span><span>🏆 Sports & esports</span><span>🎮 Made for your team</span><span>💙 Brisbane-based concept</span></div></div>
+<section id="shop"><div class="wrap"><div class="section-head"><div class="eyebrow">The NextPlay shop</div><h2>Graphics that make you stand out.</h2><p>Choose a design service to add to your order enquiry. Prices are introductory examples in AUD.</p></div>
+<div class="cards">
+<article class="card"><div class="visual"><span>GAME DAY<br>GRAPHICS</span></div><div class="card-body"><h3>Sports Graphics</h3><p>Matchday posters, fixtures, results and player-of-the-match announcements.</p><div class="price-row"><span class="price">From $5</span><button class="add" data-name="Sports Graphics" data-price="5">Add to order</button></div></div></article>
+<article class="card"><div class="visual purple"><span>PLAYER<br>SPOTLIGHT</span></div><div class="card-body"><h3>Custom Player Cards</h3><p>Personalised player cards with names, numbers, colours and stats supplied by you.</p><div class="price-row"><span class="price">From $5</span><button class="add" data-name="Custom Player Cards" data-price="5">Add to order</button></div></div></article>
+<article class="card"><div class="visual teal"><span>LEVEL UP<br>YOUR TEAM</span></div><div class="card-body"><h3>Gaming Graphics</h3><p>Profile banners, stream thumbnails and graphics for gaming communities.</p><div class="price-row"><span class="price">From $10</span><button class="add" data-name="Gaming Graphics" data-price="10">Add to order</button></div></div></article>
+</div></div></section>
+<section class="about" id="about"><div class="wrap about-grid"><div><div class="eyebrow">About NextPlay</div><h2>Made for the love of the game.</h2><p>NextPlay Studio is a creative design project bringing sports and gaming together. We help teams and players share their moments with graphics that feel energetic, clear and professional.</p><p>Every design starts with your team, your colours and your ideas.</p></div><div class="features"><div class="feature">⚡ Bold visuals<small>Strong layouts and standout colours.</small></div><div class="feature">🎯 Made for you<small>Personalised to your team or game.</small></div><div class="feature">🏅 Sport ready<small>Fixtures, results and player features.</small></div><div class="feature">🎮 Gaming style<small>Esports and creator graphics.</small></div></div></div></section>
+<section class="order" id="order"><div class="wrap"><div class="order-box"><div class="eyebrow">Start your project</div><h2>Your order enquiry</h2><p>Add the services you are interested in, then copy the enquiry for a parent or guardian to review and send.</p><div class="order-list" id="orderList">Your order is empty. Add a service from the shop above.</div><div class="order-actions"><button class="btn primary" id="copyOrder">Copy order enquiry</button><button class="btn secondary" id="clearOrder">Clear order</button></div><p class="note">Demo shop only: no payments or personal details are collected on this website. A parent or guardian should manage customer contact, orders and payments.</p></div></div></section>
+</main>
+<footer><div class="wrap foot"><strong>NEXTPLAY STUDIO · DESIGN THE NEXT LEVEL.</strong><span>Sports • Gaming • Creative Design</span><span>© <span id="year"></span> NextPlay Studio</span></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const order=[];const count=document.getElementById('cartCount'),list=document.getElementById('orderList'),toast=document.getElementById('toast');
+function notify(msg){toast.textContent=msg;toast.style.display='block';setTimeout(()=>toast.style.display='none',2200)}
+function render(){count.textContent=order.length;if(!order.length){list.textContent='Your order is empty. Add a service from the shop above.';return}list.innerHTML='<ul>'+order.map(x=>'<li>'+x.name+' — from $'+x.price+' AUD</li>').join('')+'</ul><strong>Indicative starting total: $'+order.reduce((s,x)=>s+x.price,0)+' AUD</strong>'}
+document.querySelectorAll('.add').forEach(b=>b.addEventListener('click',()=>{order.push({name:b.dataset.name,price:Number(b.dataset.price)});render();notify('Added to your enquiry')}));
+document.getElementById('clearOrder').addEventListener('click',()=>{order.length=0;render();notify('Order cleared')});
+document.getElementById('copyOrder').addEventListener('click',async()=>{if(!order.length){notify('Add a service first');return}const text='Hi NextPlay Studio,\\nI would like to ask about:\\n'+order.map(x=>'- '+x.name+' (from $'+x.price+' AUD)').join('\\n')+'\\nPlease let me know the final price and next steps.';try{await navigator.clipboard.writeText(text);notify('Enquiry copied. Ask a parent to review it before sending.')}catch(e){notify('Clipboard not available on this browser.')}})
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
